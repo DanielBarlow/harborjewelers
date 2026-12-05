@@ -20,7 +20,7 @@ const loadHomeImgs = (data) => {
         document.querySelector(".item-gallery").innerHTML += `
                 <div class="gallery-item">
                     <div class="card mb-4 box-shadow h-100">
-                        <img class="card-img-top" src="../img/${item.imgs[0]}">
+                        <img class="card-img-top" src="https://harborjewelers.nyc3.cdn.digitaloceanspaces.com/img/${item.imgs[0]}">
                         <div class="card-body d-flex flex-column justify-content-between">
                             <p style="font-weight:bold">${item.title}</p>
                             <p class="card-text">${truncateString(item.desc, 160)}</p>
@@ -44,11 +44,11 @@ const showItem = itemIndex => {
     document.querySelector('.modal-price').innerHTML = (!isNaN(parseFloat(item.price)) && item.price.indexOf('$') < 0) ? ("$" + item.price) : item.price
     document.querySelector('.modal-images').innerHTML = ""
     item.imgs.forEach(img => {
-        document.querySelector('.modal-images').innerHTML += `<img src="../img/${img}" style="display:inline;height:36vw;">`
+        document.querySelector('.modal-images').innerHTML += `<img src="https://harborjewelers.nyc3.cdn.digitaloceanspaces.com/img/${img}" style="display:inline;height:36vw;">`
     })
     $('#myModal').modal('show');
 }
-fetch('../data.json')
+fetch('https://harborjewelers.nyc3.digitaloceanspaces.com/data.json')
     .then(response => response.json())
     .then(data => loadHomeImgs(data))
     .catch(err => console.error(err));
