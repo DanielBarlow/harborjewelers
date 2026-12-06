@@ -20,7 +20,7 @@ const loadHomeImgs = (data) => {
         document.querySelector(".item-gallery").innerHTML += `
                 <div class="gallery-item">
                     <div class="card mb-4 box-shadow h-100">
-                        <img class="card-img-top" src="https://harborjewelers.nyc3.cdn.digitaloceanspaces.com/img/${item.imgs[0]}">
+                        <img class="card-img-top" onclick="showItem(${itemIndex})" src="https://harborjewelers.nyc3.cdn.digitaloceanspaces.com/img/${item.imgs[0]}">
                         <div class="card-body d-flex flex-column justify-content-between">
                             <p style="font-weight:bold">${item.title}</p>
                             <p class="card-text">${truncateString(item.desc, 160)}</p>
