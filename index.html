@@ -219,7 +219,7 @@
         const loadHomeImgs = (data) => {
             categories = ['custom-pieces', 'diamond-bridal', 'pearl-designs', 'gold-gemstones', 'silver-gemstones']
             categories.forEach((category, categoryIndex) => {
-                document.querySelector(`.home-${category}>a`).style.backgroundImage = `url('../img/${getRandFromArr(data.items.filter(item => item.cat == categoryIndex && item.featured == true)).imgs[0] || ""}')`;
+                document.querySelector(`.home-${category}>a`).style.backgroundImage = `url('https://harborjewelers.nyc3.cdn.digitaloceanspaces.com/img/${getRandFromArr(data.items.filter(item => item.cat == categoryIndex && item.featured == true)).imgs[0] || ""}')`;
             })
         }
         fetch('https://harborjewelers.nyc3.digitaloceanspaces.com/data.json')
