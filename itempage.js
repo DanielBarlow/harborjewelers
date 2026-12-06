@@ -27,7 +27,7 @@ const loadHomeImgs = (data) => {
                             <div class="d-flex justify-content-between align-items-center">
                                 <div class="btn-group">
                                     <button type="button" class="btn btn-sm btn-outline-secondary" onclick="showItem(${itemIndex})">View</button>
-                                    <button type="button" class="btn btn-sm btn-outline-secondary">Contact</button>
+                                    <a href="connect.html" class="btn btn-sm btn-outline-secondary">Contact</a>
                                 </div>
                                 <small class="text-muted">${(!isNaN(parseFloat(item.price)) && item.price.indexOf('$') < 0) ? ("$" + item.price) : item.price}</small>
                             </div>
